@@ -1,0 +1,4 @@
+asama,mlp_durust_dogruluk,mlp_durust_macro_f1
+Aşama 1: Sorun var mı?,0.934,0.789
+Aşama 2: Elektriksel / Saldırı,0.562,0.58
+Aşama 3: Ayrıntılı tür,0.386,0.36
